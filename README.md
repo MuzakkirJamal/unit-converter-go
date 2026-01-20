@@ -33,7 +33,7 @@ This app allows users to convert values across multiple measurement categories w
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/<your-username>/unit-converter-go.git
+   git clone https://github.com/MuzakkirJamal/unit-converter-go.git
    cd unit-converter-go
 
 2. Run the server:
